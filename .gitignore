@@ -1,0 +1,51 @@
+venv/
+data/
+logs/
+checkpoints/
+data/
+
+gitignore
+# ---- Python build & caches ----
+__pycache__/
+*.py[cod]
+*.so
+
+# ---- Environments & secrets ----
+.venv/
+venv/
+.env
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Data & artifacts (keep tiny samples only) ----
+data/**
+!/data/README.md            # allow README with download instructions
+!/data/samples/**           # allow small samples for tests
+
+# ---- ML outputs ----
+runs/
+outputs/
+checkpoints/
+wandb/
+*.log
+
+# ---- Model weights (choose one approach) ----
+# Option A: ignore weights completely
+*.pt
+*.pth
+*.onnx
+# Option B: track via Git LFS instead of ignoring:
+#   git lfs track "*.pt" "*.pth" "*.onnx"
+# (If you use LFS, remove the patterns above)
+
+# ---- Tests/coverage/dist ----
+.coverage
+htmlcov/
+dist/
+build/
+
+# ---- OS/Editor ----
+.DS_Store
+.vscode/
+.idea/
